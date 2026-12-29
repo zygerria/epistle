@@ -3,6 +3,8 @@
 A small mail client for the terminal, in C, with a screen drawn by [ratatui](https://ratatui.rs). It speaks IMAP, POP3, SMTP and Maildir, does PGP, and gives every
 account its own network: direct, Tor, i2p or any SOCKS5 proxy.
 
+![an inbox with an open mail next to it](docs/mail.png)
+
     make && ./epistle          first start shows a login screen
     make install               to /usr/local/bin
     ./demo.py                  try it with made-up accounts and mail; nothing leaves this machine
@@ -39,6 +41,8 @@ The mouse works too: click folders, mails, buttons, links and files, click the l
 Hold Shift to select text as usual. All colours are the terminal's own, so its theme applies.
 
 ## Accounts
+
+![the login screen, with Tor picked for the new account](docs/login.png)
 
 The first start shows a login screen: type your address and password, pick direct, Tor or i2p, and epistle fills in the servers
 and tries them. Only a login that works is saved; when the server cannot be reached, you may save it untried. The password
@@ -100,6 +104,8 @@ Riseup, Posteo, mailbox.org, cock.li and Postman (i2p). Others work with their s
 - **Tuta** has no IMAP or SMTP, so no other mail program can use it.
 
 ## What it does for your privacy
+
+![an encrypted mail, read over Tor](docs/pgp.png)
 
 - **One account, one network, no fallback.** If Tor or i2p is down, the account is offline. Names are resolved inside Tor,
   and each account has its own Tor circuit and its own i2p identity.
