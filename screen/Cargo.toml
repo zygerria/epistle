@@ -1,0 +1,16 @@
+[package]
+name = "screen"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+ratatui = { version = "0.30", default-features = false, features = ["crossterm"] }
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
